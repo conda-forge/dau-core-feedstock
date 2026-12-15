@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.22.0"
+  version: "0.23.0"
 
 package:
   name: dau-core
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dau-core/dau_core-${{ version }}.tar.gz
-  sha256: 0cb84b2cba7bb8520d70f4bf365b99ee543e4040a72129c7b0ae873595caf510
+  sha256: 9b69a0475ae785a76ca14410e0a9a788309099cf467d9b5c6c3bcfd7a7c586c8
 
 build:
   number: 0
